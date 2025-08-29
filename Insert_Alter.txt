@@ -1,0 +1,139 @@
+-- Create TABLE Dept_table( 
+--     DeptID Number(25), 
+--     DeptName Varchar(10), 
+--     DeptLoc Varchar(10) 
+-- )
+
+-- Create Table Product( 
+--     Product_id Number(10), 
+--     ProdName Varchar(10), 
+--     Price Number(10) 
+-- ) 
+
+-- Create Table Sales( 
+--     Sales_id Number(10), 
+--     sale_date Date, 
+--     Quantity Number(10) 
+-- )
+
+-- INSERT ALL 
+--     INTO Dept_table (DeptID,DeptName,DeptLoc) VALUES (1212,'tech','Arizona') 
+--     INTO Dept_table (DeptID,DeptName,DeptLoc) VALUES (2222,'Art','France') 
+--     INTO Dept_table (DeptID,DeptName,DeptLoc) VALUES (3332,'Philosophy','Germany') 
+--     INTO Dept_table (DeptID,DeptName,DeptLoc) VALUES (4443,'Music','China') 
+--     INTO Dept_table (DeptID,DeptName,DeptLoc) VALUES (5556,'Science','USA') 
+--     INTO Dept_table (DeptID,DeptName,DeptLoc) VALUES (6655,'Music','India') 
+--     INTO Dept_table (DeptID,DeptName,DeptLoc) VALUES (7776,'Finance','Japan') 
+--     INTO Dept_table (DeptID,DeptName,DeptLoc) VALUES (8887,'Sales','Russia') 
+--     INTO Dept_table (DeptID,DeptName,DeptLoc) VALUES (9998,'IT','Norway') 
+--     INTO Dept_table (DeptID,DeptName,DeptLoc) VALUES (9999,'Hardware','Taiwan') 
+     
+-- SELECT * FROM dual
+
+-- select * from Dept_table
+
+
+-- Create Table Employee( 
+--     Emp Number(25), 
+--     EmpName Varchar(10), 
+--     DOB Date, 
+--     DOJ Date, 
+--     Job Varchar(10), 
+--     Salary Number(10) 
+-- )
+-- INSERT ALL 
+--     INTO Employee (Emp, EmpName, DOB, DOJ, Job, Salary) VALUES (1212, 'A', Date'2000-01-01', Date'2020-09-30', 'Data', 50000) 
+--     INTO Employee (Emp, EmpName, DOB, DOJ, Job, Salary) VALUES (2345, 'B', Date'1992-06-15', Date'2021-11-12', 'Engineer', 62000) 
+--     INTO Employee (Emp, EmpName, DOB, DOJ, Job, Salary) VALUES (3456, 'C', Date'1985-02-20', Date'2022-04-25', 'Manager', 75000) 
+--     INTO Employee (Emp, EmpName, DOB, DOJ, Job, Salary) VALUES (4567, 'D', Date'1990-10-10', Date'2023-06-18', 'Analyst', 55000) 
+--     INTO Employee (Emp, EmpName, DOB, DOJ, Job, Salary) VALUES (5678, 'E', Date'1995-07-30', Date'2024-01-05', 'Developer', 68000) 
+--     INTO Employee (Emp, EmpName, DOB, DOJ, Job, Salary) VALUES (6789, 'F', Date'1988-11-11', Date'2022-12-01', 'Designer', 58000) 
+--     INTO Employee (Emp, EmpName, DOB, DOJ, Job, Salary) VALUES (7890, 'G', Date'1994-05-09', Date'2023-02-14', 'HR', 53000) 
+--     INTO Employee (Emp, EmpName, DOB, DOJ, Job, Salary) VALUES (8901, 'H', Date'1991-08-18', Date'2020-08-25', 'Researcher', 70000) 
+--     INTO Employee (Emp, EmpName, DOB, DOJ, Job, Salary) VALUES (9012, 'I', Date'1989-12-03', Date'2021-09-10', 'Consultant', 72000) 
+--     INTO Employee (Emp, EmpName, DOB, DOJ, Job, Salary) VALUES (1234, 'J', Date'1993-04-21', Date'2022-10-30', 'Sales', 60000) 
+     
+-- SELECT * FROM dual
+
+-- INSERT ALL 
+--  into Sales values(8465,date'2032-08-05',40000)
+--  into Sales values(875,date'2032-08-06',45000)
+--  into Sales values(875,date'2032-08-06',45000)
+--  into Sales values(81,date'2023-08-06',45000)
+--  into Sales values(9,date'2023-08-06',45000)
+--  into Sales values(10,date'2023-08-08',45000)
+--  into Sales values(11,date'2023-08-08',45000)
+--  into Sales values(12,date'2023-08-08',115000)
+--  into Sales values(3,date'2023-08-06',45000)
+--  into Sales values(44,date'2023-08-06',115000)
+-- SELECT * FROM dual
+    
+-- insert into Product values(9998,'PROGRAM',45000)
+-- insert into Product values(999,'PNG',45000)
+-- insert into Product values(99,'AIR',45000)
+-- insert into Product values(9,'IDEA',41000)
+-- insert into Product values(19,'RADIO',45000)
+-- insert into Product values(990,'PENS',45000)
+-- insert into Product values(991,'MIFO',45000)
+-- insert into Product values(919,'DATA',43000)
+-- insert into Product values(185,'DEVICES',45000)
+-- insert into Product values(8465,'MOUSE',45000)
+-- insert into Product values(8165,date'2032-08-05',45000)
+
+-- INSERT ALL 
+--     into Sales(Sales_id ,sale_date, Quantity)values(8465,date'2032-08-05',40000)
+--     into Sales(Sales_id ,sale_date, Quantity)values(875,date'2032-08-06',45000)
+--     into Sales(Sales_id ,sale_date, Quantity)values(81,date'2023-08-06',45000)
+--     into Sales(Sales_id ,sale_date, Quantity)values(9,date'2023-08-06',45000) 
+--     into Sales(Sales_id ,sale_date, Quantity)values(10,date'2023-08-08',45000) 
+--     into Sales(Sales_id ,sale_date, Quantity)values(11,date'2023-08-08',45000) 
+--     into Sales(Sales_id ,sale_date, Quantity)values(12,date'2023-08-08',115000) 
+--     into Sales(Sales_id ,sale_date, Quantity)values(3,date'2023-08-06',45000) 
+--     into Sales(Sales_id ,sale_date, Quantity)values(44,date'2023-08-06',115000) 
+--     into Sales(Sales_id ,sale_date, Quantity)values(875,date'2032-08-06',45000)
+-- SELECT * FROM dual
+
+-- INSERT ALL
+--   INTO Product (Product_id, ProdName, Price) VALUES (9998, 'PROGRAM', 45000)
+--   INTO Product (Product_id, ProdName, Price) VALUES (999, 'PNG', 45000)
+--   INTO Product (Product_id, ProdName, Price) VALUES (99, 'AIR', 45000)
+--   INTO Product (Product_id, ProdName, Price) VALUES (9, 'IDEA', 41000)
+--   INTO Product (Product_id, ProdName, Price) VALUES (19, 'RADIO', 45000)
+--   INTO Product (Product_id, ProdName, Price) VALUES (990, 'PENS', 45000)
+--   INTO Product (Product_id, ProdName, Price) VALUES (991, 'MIFO', 45000)
+--   INTO Product (Product_id, ProdName, Price) VALUES (919, 'DATA', 43000)
+--   INTO Product (Product_id, ProdName, Price) VALUES (185, 'DEVICES', 45000)
+--   INTO Product (Product_id, ProdName, Price) VALUES (8465, 'MOUSE', 45000)
+--   INTO Product (Product_id, ProdName, Price) VALUES (8165, 'IDEA', 45000) -- DATE '2032-08-05' was not applicable here
+-- SELECT * FROM dual;
+
+-- select * from Product
+-- select * from Sales
+-- select * from Employee
+
+-- DROP TABLE table_name;
+-- select * from Dept_table
+
+-- Create TABLE Dept_table( 
+--     DeptID Number(25), 
+--     DeptName Varchar(10), 
+--     DeptLoc Varchar(10) 
+-- )
+
+-- INSERT ALL 
+--     INTO Dept_table (DeptID,DeptName,DeptLoc) VALUES (1212,'tech','Arizona') 
+--     INTO Dept_table (DeptID,DeptName,DeptLoc) VALUES (2222,'Art','France') 
+--     INTO Dept_table (DeptID,DeptName,DeptLoc) VALUES (3332,'Philosophy','Germany') 
+--     INTO Dept_table (DeptID,DeptName,DeptLoc) VALUES (4443,'Music','China') 
+--     INTO Dept_table (DeptID,DeptName,DeptLoc) VALUES (5556,'Science','USA') 
+--     INTO Dept_table (DeptID,DeptName,DeptLoc) VALUES (6655,'Music','India') 
+--     INTO Dept_table (DeptID,DeptName,DeptLoc) VALUES (7776,'Finance','Japan') 
+--     INTO Dept_table (DeptID,DeptName,DeptLoc) VALUES (8887,'Sales','Russia') 
+--     INTO Dept_table (DeptID,DeptName,DeptLoc) VALUES (9998,'IT','Norway') 
+--     INTO Dept_table (DeptID,DeptName,DeptLoc) VALUES (9999,'Hardware','Taiwan') 
+     
+-- SELECT * FROM dual
+
+-- select * from Dept_table
+
+
